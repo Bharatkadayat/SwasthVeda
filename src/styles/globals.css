@@ -1,0 +1,357 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@100;200;300;400;500;600;700;800;900&family=Noto+Serif+Devanagari:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  
+  /* Ayurveda-themed Light Mode Colors */
+  --background: #f8fdf8;
+  --foreground: #1a2e1a;
+  --card: rgba(255, 255, 255, 0.7);
+  --card-foreground: #1a2e1a;
+  --popover: rgba(255, 255, 255, 0.95);
+  --popover-foreground: #1a2e1a;
+  --primary: #2d5016;
+  --primary-foreground: #ffffff;
+  --secondary: #e8f5e8;
+  --secondary-foreground: #1a2e1a;
+  --muted: #f0f7f0;
+  --muted-foreground: #5a6b5a;
+  --accent: #00ff88;
+  --accent-foreground: #0a2818;
+  --destructive: #dc2626;
+  --destructive-foreground: #ffffff;
+  --border: rgba(45, 80, 22, 0.15);
+  --input: rgba(255, 255, 255, 0.8);
+  --input-background: rgba(240, 247, 240, 0.8);
+  --switch-background: #a3b4a3;
+  
+  /* Glassmorphic Variables */
+  --glass-bg: rgba(255, 255, 255, 0.15);
+  --glass-border: rgba(255, 255, 255, 0.2);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  --glass-backdrop: blur(12px);
+  
+  /* Neon Accent Colors */
+  --neon-green: #00ff88;
+  --neon-emerald: #10ffaa;
+  --neon-mint: #4fffaa;
+  --neon-glow: 0 0 20px rgba(0, 255, 136, 0.3);
+  
+  /* Earth Tone Palette */
+  --earth-sage: #9caf88;
+  --earth-moss: #6b8e23;
+  --earth-forest: #2d5016;
+  --earth-bark: #8b7355;
+  --earth-clay: #c8956d;
+  
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: rgba(0, 255, 136, 0.3);
+  
+  /* Ayurveda-themed Chart Colors */
+  --chart-1: #6b8e23;
+  --chart-2: #9caf88;
+  --chart-3: #00ff88;
+  --chart-4: #8b7355;
+  --chart-5: #c8956d;
+  
+  --radius: 0.875rem;
+  
+  /* Sidebar with glassmorphic effect */
+  --sidebar: rgba(248, 253, 248, 0.8);
+  --sidebar-foreground: #1a2e1a;
+  --sidebar-primary: #2d5016;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: rgba(232, 245, 232, 0.6);
+  --sidebar-accent-foreground: #1a2e1a;
+  --sidebar-border: rgba(45, 80, 22, 0.1);
+  --sidebar-ring: rgba(0, 255, 136, 0.3);
+}
+
+.dark {
+  /* Ayurveda-themed Dark Mode Colors */
+  --background: #0d1a0d;
+  --foreground: #e8f5e8;
+  --card: rgba(26, 46, 26, 0.7);
+  --card-foreground: #e8f5e8;
+  --popover: rgba(26, 46, 26, 0.95);
+  --popover-foreground: #e8f5e8;
+  --primary: #9caf88;
+  --primary-foreground: #0d1a0d;
+  --secondary: #1a2e1a;
+  --secondary-foreground: #e8f5e8;
+  --muted: #152415;
+  --muted-foreground: #a3b4a3;
+  --accent: #00ff88;
+  --accent-foreground: #0d1a0d;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: rgba(156, 175, 136, 0.2);
+  --input: rgba(26, 46, 26, 0.8);
+  --input-background: rgba(21, 36, 21, 0.8);
+  --switch-background: #5a6b5a;
+  
+  /* Dark mode glassmorphic effects */
+  --glass-bg: rgba(26, 46, 26, 0.15);
+  --glass-border: rgba(156, 175, 136, 0.2);
+  --glass-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  --glass-backdrop: blur(12px);
+  
+  /* Enhanced neon glow for dark mode */
+  --neon-glow: 0 0 30px rgba(0, 255, 136, 0.5);
+  
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: rgba(0, 255, 136, 0.4);
+  
+  /* Dark mode chart colors */
+  --chart-1: #9caf88;
+  --chart-2: #6b8e23;
+  --chart-3: #00ff88;
+  --chart-4: #c8956d;
+  --chart-5: #8b7355;
+  
+  /* Dark sidebar with glassmorphic effect */
+  --sidebar: rgba(13, 26, 13, 0.8);
+  --sidebar-foreground: #e8f5e8;
+  --sidebar-primary: #9caf88;
+  --sidebar-primary-foreground: #0d1a0d;
+  --sidebar-accent: rgba(26, 46, 26, 0.6);
+  --sidebar-accent-foreground: #e8f5e8;
+  --sidebar-border: rgba(156, 175, 136, 0.1);
+  --sidebar-ring: rgba(0, 255, 136, 0.4);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-input-background: var(--input-background);
+  --color-switch-background: var(--switch-background);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  
+  /* Glassmorphic utilities */
+  --color-glass-bg: var(--glass-bg);
+  --color-glass-border: var(--glass-border);
+  --shadow-glass: var(--glass-shadow);
+  --backdrop-glass: var(--glass-backdrop);
+  
+  /* Neon accent utilities */
+  --color-neon-green: var(--neon-green);
+  --color-neon-emerald: var(--neon-emerald);
+  --color-neon-mint: var(--neon-mint);
+  --shadow-neon: var(--neon-glow);
+  
+  /* Earth tone utilities */
+  --color-earth-sage: var(--earth-sage);
+  --color-earth-moss: var(--earth-moss);
+  --color-earth-forest: var(--earth-forest);
+  --color-earth-bark: var(--earth-bark);
+  --color-earth-clay: var(--earth-clay);
+  
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Ayurveda Design System Components */
+@layer components {
+  /* Glassmorphic base effect */
+  .ayur-glass {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+    backdrop-filter: var(--glass-backdrop);
+    -webkit-backdrop-filter: var(--glass-backdrop);
+  }
+  
+  /* Pre-built glassmorphic components */
+  .ayur-glass-card {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    box-shadow: var(--glass-shadow);
+    backdrop-filter: var(--glass-backdrop);
+    -webkit-backdrop-filter: var(--glass-backdrop);
+    border-radius: 0.5rem;
+  }
+  
+  .ayur-glass-sidebar {
+    background: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    border-right: 1px solid var(--sidebar-border);
+    box-shadow: var(--glass-shadow);
+    backdrop-filter: var(--glass-backdrop);
+    -webkit-backdrop-filter: var(--glass-backdrop);
+  }
+  
+  .ayur-neon-glow {
+    box-shadow: var(--neon-glow);
+  }
+  
+  .ayur-neon-border {
+    border: 1px solid var(--neon-green);
+    box-shadow: 0 0 10px rgba(0, 255, 136, 0.2);
+  }
+  
+  .ayur-earth-gradient {
+    background: linear-gradient(135deg, 
+      var(--earth-sage) 0%, 
+      var(--earth-moss) 50%, 
+      var(--earth-forest) 100%);
+  }
+  
+  .ayur-gradient {
+    background: linear-gradient(135deg, 
+      #f8fdf8 0%, 
+      #e8f5e8 50%, 
+      #d4edda 100%);
+  }
+  
+  .dark .ayur-gradient {
+    background: linear-gradient(135deg, 
+      #0d1a0d 0%, 
+      #1a2e1a 50%, 
+      #152415 100%);
+  }
+  
+  .ayur-neon-text {
+    color: var(--neon-green);
+    text-shadow: 0 0 10px rgba(0, 255, 136, 0.3);
+  }
+  
+  .ayur-float {
+    animation: ayurFloat 3s ease-in-out infinite;
+  }
+  
+  @keyframes ayurFloat {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+  }
+  
+  .ayur-pulse-neon {
+    animation: ayurPulseNeon 2s ease-in-out infinite;
+  }
+  
+  @keyframes ayurPulseNeon {
+    0%, 100% { box-shadow: 0 0 10px rgba(0, 255, 136, 0.2); }
+    50% { box-shadow: 0 0 20px rgba(0, 255, 136, 0.4); }
+  }
+}
+
+/**
+ * Base typography. This is not applied to elements which have an ancestor with a Tailwind text class.
+ */
+@layer base {
+  :where(:not(:has([class*=" text-"]), :not(:has([class^="text-"])))) {
+    h1 {
+      font-size: var(--text-2xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h2 {
+      font-size: var(--text-xl);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h3 {
+      font-size: var(--text-lg);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    h4 {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    p {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+
+    label {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    button {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-medium);
+      line-height: 1.5;
+    }
+
+    input {
+      font-size: var(--text-base);
+      font-weight: var(--font-weight-normal);
+      line-height: 1.5;
+    }
+  }
+}
+
+html {
+  font-size: var(--font-size);
+}
+
+/* Font families for multilingual support */
+.font-english {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.font-devanagari {
+  font-family: 'Noto Sans Devanagari', 'Noto Serif Devanagari', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+/* Language-specific adjustments */
+[lang="hi"], [lang="ne"], [lang="sa"] {
+  font-family: 'Noto Sans Devanagari', 'Noto Serif Devanagari', system-ui, sans-serif;
+}
+
+[lang="en"] {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
